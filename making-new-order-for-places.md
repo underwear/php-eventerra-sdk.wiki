@@ -9,6 +9,7 @@
     ]);
     
     $concertId = 99;
+
     $places = [];
     $places[] = new \Eventerra\Entities\EventerraPlace([
     	'block' => 'Rang Seite Links',
@@ -16,7 +17,6 @@
     	'place' => 4,
     	'price' => 79.00
     ]);
-    
     $places[] = new \Eventerra\Entities\EventerraPlace([
     	'block' => 'Rang Seite Links',
     	'row' => 2,
