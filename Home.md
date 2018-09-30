@@ -1,6 +1,6 @@
 Welcome to the php-eventerra-sdk wiki!
 
-Code examples:
+**Code examples:**
 
 * Getting Tours
 * Getting Concerts for Tour
