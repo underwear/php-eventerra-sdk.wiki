@@ -1,4 +1,4 @@
-# Welcome to the php-eventerra-sdk wiki!
+Welcome to the php-eventerra-sdk wiki!
 
 Pages:
 * Getting Tours
