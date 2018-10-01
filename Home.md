@@ -11,8 +11,5 @@ Welcome to the php-eventerra-sdk wiki!
 
 **Some more**
 
-* [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-monolog-logger)
-
-**Extra**
-
-* [One more full-cycle code example](https://github.com/underwear/php-eventerra-sdk/wiki/one-more-full-cycle-code-example)
+* [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-monolog-logger
+* [Getting tours, concerts, making and canceling order](https://github.com/underwear/php-eventerra-sdk/wiki/one-more-full-cycle-code-example)
