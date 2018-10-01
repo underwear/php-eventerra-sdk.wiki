@@ -13,3 +13,5 @@
     $tours = $eventerra->getTours();
     
     print_r($tours);
+
+See also > Monolog Official Documentation https://github.com/Seldaek/monolog
