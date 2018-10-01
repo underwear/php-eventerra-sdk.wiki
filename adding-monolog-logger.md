@@ -14,4 +14,5 @@
     
     print_r($tours);
 
-See also > Monolog Official Documentation https://github.com/Seldaek/monolog
+## See also:
+[Monolog Official Documentation and Repo](https://github.com/Seldaek/monolog)
