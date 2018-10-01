@@ -9,4 +9,6 @@
     	'secret' => 'pass1w0rd!'
     ], $myMonolog);
     
-    $eventerra->getTours();
+    $tours = $eventerra->getTours();
+    
+    print_r($tours);
