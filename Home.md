@@ -6,6 +6,8 @@ Welcome to the php-eventerra-sdk wiki!
 * Getting Concerts for Tour
 * Getting free Places for Concert
 
+* Locking/Unlocking place for 30 min
+
 * [Making new order for places](https://github.com/underwear/php-eventerra-sdk/wiki/making-new-order-for-places)
 * Canceling order
 
