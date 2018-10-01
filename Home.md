@@ -2,7 +2,7 @@ Welcome to the php-eventerra-sdk wiki!
 
 **Code examples:**
 
-* Getting Tours
+* [Getting Tours](https://github.com/underwear/php-eventerra-sdk/wiki/get-tours)
 * Getting Concerts for Tour
 * Getting free Places for Concert
 
