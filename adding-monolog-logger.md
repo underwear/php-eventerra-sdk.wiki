@@ -1,3 +1,5 @@
+All you need is passing second argument in the Eventerra class constructor:
+    
     <?php    
     
     // composer autoloader
