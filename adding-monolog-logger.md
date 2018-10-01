@@ -1,0 +1,9 @@
+    // composer autoloader
+    require_once "vendor/autoload.php";
+    
+    $myMonolog = new \Monolog\Logger('testMonologLogger');
+    
+    $eventerra = new \Eventerra\Eventerra([
+    	'aid' => '123,
+    	'secret' => 'pass1w0rd!'
+    ], $myMonolog);
