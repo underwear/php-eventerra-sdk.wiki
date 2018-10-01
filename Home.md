@@ -14,4 +14,5 @@ Welcome to the php-eventerra-sdk wiki!
 * [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-monolog-logger)
 
 **Extra**
-[One more full-cycle code example](https://github.com/underwear/php-eventerra-sdk/wiki/one-more-full-cycle-code-example)
+
+* [One more full-cycle code example](https://github.com/underwear/php-eventerra-sdk/wiki/one-more-full-cycle-code-example)
