@@ -11,4 +11,4 @@ Welcome to the php-eventerra-sdk wiki!
 
 **Some more**
 
-* [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/making-new-order-for-places)
+* [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-monolog-logger)
