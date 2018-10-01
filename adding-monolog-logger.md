@@ -7,3 +7,5 @@
     	'aid' => '123,
     	'secret' => 'pass1w0rd!'
     ], $myMonolog);
+    
+    $eventerra->getTours();
