@@ -9,7 +9,7 @@ Welcome to the php-eventerra-sdk wiki!
 * [Making new order for places](https://github.com/underwear/php-eventerra-sdk/wiki/making-new-order-for-places)
 * Canceling order
 
-**Some more**
+**Some more:**
 
 * [Adding Monolog logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-monolog-logger)
 
