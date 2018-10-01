@@ -16,5 +16,7 @@ All you need is passing second argument in the Eventerra class constructor:
     
     print_r($tours);
 
+You can use any PSR-3 compatible logger.
+
 ## See also:
 [Monolog Official Documentation and Github Repo](https://github.com/Seldaek/monolog)
