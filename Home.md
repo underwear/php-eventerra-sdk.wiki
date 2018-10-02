@@ -15,4 +15,4 @@ Welcome to the php-eventerra-sdk wiki!
 
 * [Adding logger](https://github.com/underwear/php-eventerra-sdk/wiki/adding-logger)
 
-* [Getting tours, concerts, making and canceling order](https://github.com/underwear/php-eventerra-sdk/wiki/one-more-full-cycle-code-example)
+* Getting tours, concerts, making and canceling order
