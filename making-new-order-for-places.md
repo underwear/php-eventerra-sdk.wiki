@@ -24,9 +24,8 @@
     	'price' => 79.00
     ]);
     
-    
-    $order = $eventerra->newOrder($concertId, $places); 
     // this returns instance of Eventerra\Entities\EventerraOrder
+    $order = $eventerra->newOrder($concertId, $places); 
     
     // print_r($order);
     // $order->totalSum;
