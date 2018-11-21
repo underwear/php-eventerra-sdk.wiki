@@ -25,6 +25,13 @@
     ]);
     
     
-    $order = $eventerra->newOrder($concertId, $places);
+    $order = $eventerra->newOrder($concertId, $places); 
+    // this returns instance of Eventerra\Entities\EventerraOrder
     
-    print_r($order);
+    // print_r($order);
+    // $order->totalSum;
+    // $order->status;
+    // $order->linkPdfTicket;
+    // $order->items; // instance of Eventerra\Entities\EventerraOrderItem
+    // $order->items[1]->barcode;
+
